@@ -1,0 +1,32 @@
+# Select a provider and model locally with hermes model.
+agent:
+  max_turns: 90
+  reasoning_effort: medium
+  api_max_retries: 3
+  task_completion_guidance: true
+  parallel_tool_call_guidance: true
+  verbose: false
+
+compression:
+  enabled: true
+  threshold: 0.5
+  target_ratio: 0.2
+  protect_first_n: 3
+  protect_last_n: 20
+
+display:
+  streaming: true
+  inline_diffs: true
+  file_mutation_verifier: true
+  show_reasoning: false
+  tool_progress: all
+  resume_exchanges: 10
+  resume_skip_tool_only: true
+  in_app_tips: false
+  in_app_tours: false
+
+# Public defaults for flagged commands.
+approvals:
+  mode: manual
+  cron_mode: deny
+  single_query_mode: deny

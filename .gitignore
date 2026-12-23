@@ -1,0 +1,16 @@
+*
+!/.gitignore
+!/.env.example
+!/README.md
+!/LICENSE
+!/SOUL.md
+!/config.yaml
+!/profiles/
+!/profiles/builder/
+!/profiles/editor/
+!/profiles/*/SOUL.md
+!/skills/
+!/skills/verify-work/
+!/skills/verify-work/SKILL.md
+!/scripts/
+!/scripts/create-example.sh
